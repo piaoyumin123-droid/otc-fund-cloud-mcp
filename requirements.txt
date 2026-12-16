@@ -1,0 +1,9 @@
+fastmcp>=2.14.0
+uvicorn>=0.34.0
+starlette>=0.45.0
+akshare>=1.16.0
+yfinance>=0.2.50
+pandas>=2.2.0
+numpy>=1.26.0
+requests>=2.32.0
+google-cloud-storage>=2.18.0

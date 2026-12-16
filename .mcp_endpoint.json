@@ -1,0 +1,7 @@
+{
+  "service_url": "https://otc-fund-cloud-mcp-3cyjtzrcdq-du.a.run.app",
+  "mcp_url_with_token": "https://otc-fund-cloud-mcp-3cyjtzrcdq-du.a.run.app/s/ce079dabc6d3ee64b5249fd344e877db74bca7b71567c752/mcp",
+  "mcp_url_bearer": "https://otc-fund-cloud-mcp-3cyjtzrcdq-du.a.run.app/mcp",
+  "cron_url": "https://otc-fund-cloud-mcp-3cyjtzrcdq-du.a.run.app/cron/daily",
+  "bucket": "otc-fund-briefs-126528881739"
+}
