@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-for mod_name in ("akshare", "yfinance", "google", "google.cloud", "google.cloud.storage"):
+for mod_name in ("akshare", "yfinance", "requests", "google", "google.cloud", "google.cloud.storage"):
     if mod_name not in sys.modules:
         sys.modules[mod_name] = types.ModuleType(mod_name)
 if not hasattr(sys.modules["google.cloud"], "storage"):
